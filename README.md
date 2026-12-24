@@ -12,6 +12,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Companion paper on symmetry.** [Point-transitive designs on a fourth power of a prime](prime-fourth/README.md) reduces the square-window construction at those orders to one possible Sylow group. The result is conditional and leaves that group open.
 
+**Dense restrictions.** [New paper and code](dense-restrictions/README.md) give the sharp order for arbitrary dense restrictions of designs with a transitive abelian group, a divisor bound for any transitive parent, and a reduction at prime fourth powers even if the retained points break all symmetries.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
