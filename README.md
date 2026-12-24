@@ -14,6 +14,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Dense restrictions.** [New paper and code](dense-restrictions/README.md) give the sharp order for arbitrary dense restrictions of designs with a transitive abelian group, a divisor bound for any transitive parent, and a reduction at prime fourth powers even if the retained points break all symmetries.
 
+**Ranks of block-count tables.** [The three papers and scripts](block-tables/README.md) give necessary rank growth for every pair of balanced labelings, a sharp dimension bound for binary matrix games and matching constructions for fractional pair covers. The general existence question for unweighted designs remains open.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
