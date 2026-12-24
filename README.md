@@ -10,6 +10,8 @@ $$
 
 For resolvable designs the constant term increases to $25/3$. The full question of whether designs with $M=O(\sqrt n)$ exist for all sufficiently large $n$ remains open in this work.
 
+**Companion paper on symmetry.** [Point-transitive designs on a fourth power of a prime](prime-fourth/README.md) reduces the square-window construction at those orders to one possible Sylow group. The result is conditional and leaves that group open.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
