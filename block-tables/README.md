@@ -6,7 +6,7 @@
 |---|---|---|
 | [The ranks of tables of block counts in pairwise balanced designs](block-tables.pdf) | Rank lower bounds for every pair of balanced labelings | [Source](block-tables.tex) · [Checks](block_tables.py) |
 | [Realizing rational values by small binary matrix games](rational-games.pdf) | Matching upper and lower bounds on both dimensions for a prescribed value in a compact subinterval of $(0,1)$ | [Source](rational-games.tex) · [Checks](rational_games.py) |
-| [Sharp ranks for fractional pair covers](fractional-tables.pdf) | Exact pair weights and integer size multiplicities at both rank orders | [Source](fractional-tables.tex) · [Checks](fractional_tables.py) |
+| [Sharp ranks for fractional pair covers](fractional-tables.pdf) | Exact pair weights and integer size multiplicities at both rank orders | [Source](fractional-tables.tex) · [Checks](fractional_tables.py) · [Large cases](compressed_tables.py) |
 
 ## What a design would require
 
@@ -32,6 +32,7 @@ Run in this directory with Python 3.10 or later, standard library only. Compile 
 python block_tables.py
 python rational_games.py
 python fractional_tables.py
+python compressed_tables.py
 tectonic --untrusted block-tables.tex
 tectonic --untrusted rational-games.tex
 tectonic --untrusted fractional-tables.tex
@@ -40,6 +41,7 @@ tectonic --untrusted fractional-tables.tex
 * The first script checks 664 sampling outcomes on 24 tables, 1,241 matrix games with primal and dual certificates, 80 box saddle examples with rational bounds on the square root, 28 ordered-mass cutoffs and variance identities in five finite designs.
 * The second checks five rational encodings, 31 games before circulant expansion, 252 small circulants, 10,001 exact pair budgets and 808 diagonal tables. The large binary matrices are represented implicitly.
 * The third checks 510 triangular games with up to six retained terms, including 102 tests of the first circulant expansion in compressed form. It tests rounding, total correction and all four pair orbits on 31 small mixtures. The mixtures use small circulants and choose enough disjoint pairs to reach the required variance increase. It also verifies 50 examples for the large-size exception.
+* The fourth works with multiplicities of identical rows and columns. It tests the triangular games with the circulant expansion, rounding, correction, margin changes and four pair orbits for 150 mixtures on 300 tables at $s=2^{64},2^{96},2^{128},2^{256},2^{512}$. It certifies the cutoff with rational bounds for the logarithm. These examples do not give a general threshold.
 
 These programs test finite identities and examples. The asymptotic arguments are in the papers. [SHA256SUMS](SHA256SUMS) records the source files, scripts, this page and the PDFs as published. Recompiling the PDFs can change their byte representation.
 
