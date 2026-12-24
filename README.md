@@ -16,6 +16,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Ranks of block-count tables.** [The three papers and scripts](block-tables/README.md) give necessary rank growth for every pair of balanced labelings, a sharp dimension bound for binary matrix games and matching constructions for fractional pair covers. The general existence question for unweighted designs remains open.
 
+**Full automorphism group.** [The proof and two checks](automorphisms/README.md) extend Koch's estimate to every fixed $C$. If $M \le C\sqrt n$ then the full automorphism group has order $O_C(\sqrt n)$. The existence question remains open for small groups.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
