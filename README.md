@@ -30,6 +30,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Binary incidence arrays.** [The proof and certificate](wedge/README.md) exclude splitting two complementary lists of binary graphs into large blocks on any positive-density point set. The obstruction already occurs on a space of dimension six and forces $\Omega(n^{5/4})$ blocks of one size in the stated class.
 
+**Quadratic graphs over primes.** [The proof and checks](coefficients/README.md) exclude arbitrary fragments of graphs $Y=ax^2+bx+c$ using any $O(p)$ coefficient pairs $(a,b)$ over the prime field of order $p$. This applies on the full plane and on dense sets with asymptotically equal row counts, including exact designs with $o(p^4)$ pairs on exceptional blocks.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
