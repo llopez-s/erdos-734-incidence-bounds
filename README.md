@@ -28,6 +28,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Two systems of translates.** [The proof and checks](translates/README.md) give the sharp order $n^{3/4}$ for arbitrary fragments of translates of a difference set and its negative on a positive-density point set. Approximate difference sets and losses of pairs admit a quantitative version.
 
+**Binary incidence arrays.** [The proof and certificate](wedge/README.md) exclude splitting two complementary lists of binary graphs into large blocks on any positive-density point set. The obstruction already occurs on a space of dimension six and forces $\Omega(n^{5/4})$ blocks of one size in the stated class.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
