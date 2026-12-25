@@ -26,6 +26,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Quadratic evaluations.** [The paper and finite checks](evaluations/README.md) classify dense exact designs made from whole evaluation fibres of binary quadratic forms in characteristic two. They exclude selection by argument at this scale in odd characteristic. A separate theorem gives an extremal bound for intersecting families in the classical Laguerre plane of large even order.
 
+**Two systems of translates.** [The proof and checks](translates/README.md) give the sharp order $n^{3/4}$ for arbitrary fragments of translates of a difference set and its negative on a positive-density point set. Approximate difference sets and losses of pairs admit a quantitative version.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
