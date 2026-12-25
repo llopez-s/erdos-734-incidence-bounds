@@ -18,6 +18,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Full automorphism group.** [The proof and two checks](automorphisms/README.md) extend Koch's estimate to every fixed $C$. If $M \le C\sqrt n$ then the full automorphism group has order $O_C(\sqrt n)$. The existence question remains open for small groups.
 
+**Local pair counts.** [New construction and checks](local-counts/README.md) give the target size multiplicity for all sufficiently large orders, bounded pair multiplicities and exact partner counts against each full cell of a partition. Pairwise uniqueness remains open.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
