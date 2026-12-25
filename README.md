@@ -20,6 +20,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Local pair counts.** [New construction and checks](local-counts/README.md) give the target size multiplicity for all sufficiently large orders, bounded pair multiplicities and exact partner counts against each full cell of a partition. Pairwise uniqueness remains open.
 
+**Transversal blocks.** [Candidate columns and finite checks](candidates/README.md) show that on the square, sufficiently large designs built from completed columns with an invariant candidate law have at least $4\sqrt n$ blocks of some size. This includes columns obtained from group actions on labels.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
