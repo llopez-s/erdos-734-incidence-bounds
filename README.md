@@ -22,6 +22,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Transversal blocks.** [Candidate columns and finite checks](candidates/README.md) show that on the square, sufficiently large designs built from completed columns with an invariant candidate law have at least $4\sqrt n$ blocks of some size. This includes columns obtained from group actions on labels.
 
+**Exact coverage within cells.** [The paper and exact checks](sections/README.md) give sharp orders for a random family covering every pair once in expectation and all pairs within a partition exactly. In particular the target for comparable numbers of rows and labels is impossible with translated linear maps over fields of growing order.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
