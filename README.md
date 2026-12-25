@@ -16,7 +16,7 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Ranks of block-count tables.** [The three papers and scripts](block-tables/README.md) give necessary rank growth for every pair of balanced labelings, a sharp dimension bound for binary matrix games and matching constructions for fractional pair covers. The general existence question for unweighted designs remains open.
 
-**Full automorphism group.** [The proof and two checks](automorphisms/README.md) extend Koch's estimate to every fixed $C$. If $M \le C\sqrt n$ then the full automorphism group has order $O_C(\sqrt n)$. The existence question remains open for small groups.
+**Full automorphism group.** [The proof and two checks](automorphisms/README.md) give an alternative proof of the bound for all fixed $C$, also proved earlier by [Tony Montero Canete](https://github.com/mocca95/erdos-734-symmetry/blob/ccfe613bf995f5fe2a33f796b9ed96ca2a1749da/symmetry.tex). If $M \le C\sqrt n$ then the full automorphism group has order $O_C(\sqrt n)$. The existence question remains open for small groups.
 
 **Local pair counts.** [New construction and checks](local-counts/README.md) give the target size multiplicity for all sufficiently large orders, bounded pair multiplicities and exact partner counts against each full cell of a partition. Pairwise uniqueness remains open.
 

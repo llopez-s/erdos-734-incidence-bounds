@@ -4,6 +4,8 @@
 
 **Partial result for [Erdős problem 734](https://www.erdosproblems.com/734).** If a proper pairwise balanced design on $n$ points has at most $C\sqrt n$ blocks of each size, its **full** automorphism group has at most $D(C)\sqrt n$ elements. This holds for every fixed $C$. It leaves the existence question open for designs with few symmetries.
 
+**Attribution added 25 December 2026.** [Tony Montero Canete, Theorem 1](https://github.com/mocca95/erdos-734-symmetry/blob/ccfe613bf995f5fe2a33f796b9ed96ca2a1749da/symmetry.tex) proved the same bound for every fixed $C$ in [submission SJ2459](https://www.erdosproblemaday.com/submission/sj2459) on 23 December, before [our submission EM62MP](https://www.erdosproblemaday.com/submission/em62mp) on 24 December. We thank the reviewers for pointing this out. The present argument uses the random subgroup theorem below. We make no priority claim for the design bound. The original paper remains available [as submitted](https://github.com/llopez-s/erdos-734-incidence-bounds/tree/b9069b0cf328f345977fbeac44de028eae6e481c/automorphisms).
+
 [Bennet Luis Koch, Theorem 8 and Supplement §8](https://doi.org/10.5281/zenodo.25134586) proved the estimate for $C<\sqrt{14}$ and the bound $n^{1/2+o(1)}$ for general $C$. Section 2 states and cites his orbit estimates. [Cinna Davis](https://itsdavis.com/solved-conjectures/results/erdos-block-size-multiplicity/symmetry/) discusses the earlier point-symmetry obstruction. The group in this note acts on the design itself. A separate [paper on dense restrictions](../dense-restrictions/README.md) concerns symmetry of a larger parent design.
 
 ## Proof outline
