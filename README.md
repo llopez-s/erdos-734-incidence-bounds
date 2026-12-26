@@ -32,6 +32,8 @@ For resolvable designs the constant term increases to $25/3$. The full question 
 
 **Quadratic graphs over primes.** [The proof and checks](coefficients/README.md) exclude arbitrary fragments of graphs $Y=ax^2+bx+c$ using any $O(p)$ coefficient pairs $(a,b)$ over the prime field of order $p$. This applies on the full plane and on dense sets with asymptotically equal row counts, including exact designs with $o(p^4)$ pairs on exceptional blocks.
 
+**Frobenius graphs and local counts.** [Four papers with reproducible checks](fragments-and-counts/README.md) give a power bound for arbitrary fragments of $Y=ax^{p^r}+ix+c$ with few $a$ and $2<p^r<q$, a sharp order for two affine planes, explicit powers for translated constructions, and a restriction on predicting local counts in any design at the target scale.
+
 ## What the proof establishes
 
 - Section 2 reduces all nonnegative weighted incidence inequalities to a one-variable minimization. A finite list of profiles gives the exact answer for the relaxation with real multiplicities when the last size has capacity at least two.
