@@ -107,6 +107,8 @@ def shift_test():
 
 
 if __name__=="__main__":
+    if not __debug__:
+        raise SystemExit("Run without -O so assertions are active")
     print('forced permutations',sum(switch_test(n) for n in range(3,9)))
     for n in (5,7,11,13,17,19,23,29,31):matrix(n)
     verify_development(*matrix(5))
